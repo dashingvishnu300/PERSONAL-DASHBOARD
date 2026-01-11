@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vishnu Bhargava | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>My Dashboard</h2>
+        <p class="name">Vishnu Bhargava</p>
+        <p class="role">B.Tech CSE (AI & DS)</p>
+
+        <button class="dark-btn" onclick="toggleDarkMode()">🌙 Dark Mode</button>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+
+        <!-- Profile -->
+        <div class="card">
+            <h3>Profile</h3>
+            <p><b>Name:</b> <span id="name"></span></p>
+            <p><b>Branch:</b> <span id="branch"></span></p>
+            <p><b>Semester:</b> <span id="semester"></span></p>
+        </div>
+
+        <!-- Academic -->
+        <div class="card">
+            <h3>Academic</h3>
+            <p><b>CGPA:</b> <span id="cgpa"></span></p>
+
+            <div class="progress-container">
+                <div id="cgpaBar"></div>
+            </div>
+
+            <p><b>Total Credits (Till 5th Sem):</b> <span id="credits"></span></p>
+        </div>
+
+        <!-- Developer Section -->
+        <div class="card">
+    <h3>Developer Profile</h3>
+
+    <p><b>Skills:</b></p>
+    <ul>
+        <li>Python</li>
+        <li>C++</li>
+        <li>Data Structures & Algorithms</li>
+        <li>HTML, CSS, JavaScript</li>
+        <li>AI & Data Science Basics</li>
+    </ul>
+
+    <p><b>Profiles:</b></p>
+
+    <a href="https://github.com/dashingvishnu300" target="_blank">
+        🔗 GitHub
+    </a><br>
+
+    <a href="https://www.linkedin.com/in/vishnu-bhargava-478b62286" target="_blank">
+        🔗 LinkedIn
+    </a><br>
+
+    <a href="https://www.geeksforgeeks.org/profile/bhargavavmm2k" target="_blank">
+        🔗 GeeksforGeeks
+    </a>
+</div>
+
+        <!-- To-Do -->
+        <div class="card">
+            <h3>To-Do List</h3>
+            <input type="text" id="taskInput" placeholder="Add a task">
+            <button onclick="addTask()">Add</button>
+            <ul id="taskList"></ul>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
